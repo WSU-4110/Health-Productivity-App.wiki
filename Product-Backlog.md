@@ -24,9 +24,9 @@
   * Estimate: 5
 
 
-### Sprint 2: 
+## Sprint 2: 
 
-##### Backlog items
+### Backlog items
  	                                                                        
 * Allow a user to delete their account 	 
   * Estimate: 10
@@ -50,9 +50,9 @@
   * Estimate: 5                                                                                           
 
 
-### Sprint 3: 
+## Sprint 3: 
 
-##### Backlog items	
+### Backlog items	
                                                                        
 * Allow a user to pull and push their application from a database
   * Estimate: 10
