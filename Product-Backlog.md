@@ -1,13 +1,13 @@
 Sprint 1: 
 
-                   Backlog item 	                                                                         Estimate
-Allow a user to create a personal account with unique username and password	                                   10
-Allow a user to login their personal account 	                                                                    8
-Allow a user to create their own reminders 	                                                                    8
-Allow a user can add their own reminders 	                                                                    7
-Allow a user to see their preset reminders	                                                                    5
-Allow a user can add personal information to the preset reminders (working hours, weight)	                    7
-Allow a user can add present current date	                                                                    5
+Backlog item 	                                                                            Estimate
+Allow a user to create a personal account with unique username and password	                  10
+Allow a user to login their personal account 	                                                   8
+Allow a user to create their own reminders 	                                                   8
+Allow a user can add their own reminders 	                                                   7
+Allow a user to see their preset reminders	                                                   5
+Allow a user can add personal information to the preset reminders (working hours, weight)	   7
+Allow a user can add present current date	                                                   5
 
 
 
