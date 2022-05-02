@@ -16,7 +16,7 @@ Connect login and register pages with database (Masrur Akif).
 
 Integrate all GUI pages together (Mohammad Ismail).
 
-Create and integrate analog clock (Jacob Bennett).
+Integrate analog clock (Jacob Bennett).
 
 ### Sprint 3
 View and delete reminder functionality addition (Monica Garcia).
