@@ -19,6 +19,6 @@ Integrate all GUI pages together (Mohammad Ismail).
 Integrate analog clock (Jacob Bennett).
 
 ### Sprint 3
-View and delete reminder functionality addition (Monica Garcia).
+Add view and delete reminder functionality (Monica Garcia).
 
 Create Account Settings and connect it to database (Masrur Akif).
